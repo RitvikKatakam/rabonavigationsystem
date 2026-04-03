@@ -1,9 +1,9 @@
 import numpy as np
 import os
-from origindrive.path_smoother import smooth_path
-from origindrive.trajectory_generator import generate_trajectory
-from origindrive.controller import simulate
-from origindrive.visualiser import plot_path_comparison, plot_velocity_profile, plot_tracking_result, plot_angular_velocity
+from rabonavigation.path_smoother import smooth_path
+from rabonavigation.trajectory_generator import generate_trajectory
+from rabonavigation.controller import simulate
+from rabonavigation.visualiser import plot_path_comparison, plot_velocity_profile, plot_tracking_result, plot_angular_velocity
 
 WAYPOINTS = [
     (0.0,0.0),

@@ -1,6 +1,6 @@
 from setuptools import setup
 
-package_name = 'origindrive'
+package_name = 'rabonavigation'
 
 setup(
     name=package_name,
@@ -15,12 +15,12 @@ setup(
     zip_safe=True,
     maintainer='user',
     maintainer_email='user@todo.todo',
-    description='ROS2 integration for origindrive simulation',
+    description='ROS2 integration for rabonavigation simulation',
     license='TODO: License declaration',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'navigation_node = origindrive.main:main'
+            'navigation_node = rabonavigation.main:main'
         ],
     },
 )
