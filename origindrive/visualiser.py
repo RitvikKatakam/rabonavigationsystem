@@ -1,5 +1,10 @@
 import matplotlib.pyplot as plt
 import numpy as np
+import os
+
+RESULTS_DIR = "results"
+if not os.path.exists(RESULTS_DIR):
+    os.makedirs(RESULTS_DIR)
 
 def plot_path_comparison(waypoints, smooth):
 
@@ -11,7 +16,7 @@ def plot_path_comparison(waypoints, smooth):
     plt.legend()
     plt.title("Path Smoothing")
 
-    plt.savefig("path_smoothing.png")
+    plt.savefig(os.path.join(RESULTS_DIR, "path_smoothing.png"))
     plt.close()
 
 def plot_velocity_profile(t,v):
@@ -22,7 +27,7 @@ def plot_velocity_profile(t,v):
     plt.xlabel("Time")
     plt.ylabel("Speed")
 
-    plt.savefig("velocity_profile.png")
+    plt.savefig(os.path.join(RESULTS_DIR, "velocity_profile.png"))
     plt.close()
 
 def plot_tracking_result(traj,history):
@@ -35,7 +40,7 @@ def plot_tracking_result(traj,history):
     plt.legend()
     plt.title("Tracking Performance")
 
-    plt.savefig("tracking_result.png")
+    plt.savefig(os.path.join(RESULTS_DIR, "tracking_result.png"))
     plt.close()
 
 def plot_angular_velocity(history):
@@ -44,5 +49,5 @@ def plot_angular_velocity(history):
     plt.plot(history["omega"])
     plt.title("Angular Velocity")
 
-    plt.savefig("omega_profile.png")
+    plt.savefig(os.path.join(RESULTS_DIR, "omega_profile.png"))
     plt.close()
